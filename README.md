@@ -123,3 +123,11 @@ pip install pandas matplotlib scikit-learn
 ```bash
 python makePredictions.py
 ```
+
+## Referência
+
+Este projeto foi desenvolvido com base no tutorial:
+
+- https://machinelearningmastery.com/machine-learning-in-python-step-by-step/
+
+O objetivo principal foi estudar conceitos fundamentais de Machine Learning utilizando Python e Scikit-Learn.
