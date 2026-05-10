@@ -5,14 +5,14 @@
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green.svg)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Data%20Visualization-lightblue.svg)
 
-## 📌 Sobre o Projeto
+##  Sobre o Projeto
 Este é um projeto completo de Machine Learning (Aprendizado de Máquina) focado na classificação do clássico **Iris Dataset**. O objetivo principal do projeto é analisar os dados das flores Iris, visualizar suas características, comparar múltiplos algoritmos de classificação e, por fim, criar um modelo capaz de prever a classe da flor com base em suas dimensões (comprimento e largura das sépalas e pétalas).
 
 A arquitetura do projeto foi pensada de forma modular, separando responsabilidades para manter o código limpo, organizado e fácil de manter.
 
 ---
 
-## ⚙️ Como Funciona?
+##  Como Funciona?
 O fluxo de trabalho do projeto segue as melhores práticas de Ciência de Dados:
 
 1. **Coleta e Limpeza:** Carregamento do dataset diretamente de um repositório online.
@@ -23,17 +23,17 @@ O fluxo de trabalho do projeto segue as melhores práticas de Ciência de Dados:
 
 ---
 
-## 📦 Módulos do Projeto
+##  Módulos do Projeto
 
 O código foi dividido em 5 arquivos principais, cada um com uma responsabilidade única:
 
-### 1. `utils.py` 🛠️
+### 1. `utils.py` 
 
 Atua como o **núcleo de dependências** do projeto. Em vez de poluir os outros arquivos com dezenas de importações, todas as bibliotecas (`pandas`, `matplotlib`, módulos do `sklearn`) são importadas aqui. Os outros scripts apenas importam tudo de `utils`, deixando o código incrivelmente limpo.
 
 ---
 
-### 2. `summarizeDataset.py` 📊
+### 2. `summarizeDataset.py` 
 
 Responsável pela **Análise Exploratória Inicial**.
 
@@ -45,7 +45,7 @@ Responsável pela **Análise Exploratória Inicial**.
 
 ---
 
-### 3. `dataVisualization.py` 📈
+### 3. `dataVisualization.py` 
 
 Focado em **entender os dados visualmente**. Ele gera três tipos de gráficos essenciais:
 
@@ -55,7 +55,7 @@ Focado em **entender os dados visualmente**. Ele gera três tipos de gráficos e
 
 ---
 
-### 4. `evaluateAlgorithms.py` 🤖
+### 4. `evaluateAlgorithms.py` 
 
 O coração analítico do projeto. Aqui ocorre a **batalha dos algoritmos**:
 
@@ -75,7 +75,7 @@ O coração analítico do projeto. Aqui ocorre a **batalha dos algoritmos**:
 
 ---
 
-### 5. `makePredictions.py` 🎯
+### 5. `makePredictions.py` 
 
 O módulo de **conclusão e predição**. Com base na avaliação anterior, o **SVM (Support Vector Classifier)** foi escolhido.
 
@@ -91,7 +91,7 @@ Este script:
 
 ---
 
-## 🚀 Implementações e Técnicas Utilizadas
+##  Implementações e Técnicas Utilizadas
 
 - **Separação de Dados (Train-Test Split):** Foi implementada uma divisão onde 80% dos dados são usados para treinar o modelo e 20% (`test_size=0.20`) são estritamente reservados para testes cegos. Fixei o `random_state=1` para garantir a reprodutibilidade.
 
@@ -103,7 +103,7 @@ Este script:
 
 ---
 
-## 💻 Como Rodar o Projeto
+## Como Rodar o Projeto
 
 1. Clone o repositório:
 
